@@ -1,0 +1,6 @@
+
+export default function About() {
+  return (
+    <div><h1>Đây là trang giới thiệu</h1></div>
+  )
+}
